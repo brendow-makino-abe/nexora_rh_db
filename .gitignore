@@ -1,0 +1,28 @@
+# Configurações locais e credenciais
+.env
+.env.*
+*.cnf
+*.ini
+.mylogin.cnf
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Arquivos temporários, logs e cópias locais
+*.log
+*.tmp
+*.bak
+*.mwb.bak
+.mysql-test/
+.validation/
+__pycache__/
+
+# Sistema operacional e preferências de editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Manter SQL, modelos, documentação e resultados intencionais versionáveis.
